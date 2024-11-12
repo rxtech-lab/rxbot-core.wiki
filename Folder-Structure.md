@@ -18,8 +18,7 @@ export default async function Page() {
   );
 }
 ```
-
-### How It Works
+> How it works
 1. Rx-Bot automatically discovers your page components through the file system
 2. Components are rendered server-side
 3. The rendered content is automatically dispatched to your configured bot
