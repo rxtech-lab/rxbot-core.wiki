@@ -1,5 +1,3 @@
-# File System Routing in Rx-Bot
-
 ## Overview
 Rx-Bot implements an intuitive file system-based routing system inspired by Next.js. This approach allows you to define your bot's pages by simply creating files in your project structure, making routing straightforward and maintainable.
 
