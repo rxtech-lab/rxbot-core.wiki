@@ -1,9 +1,6 @@
-## Overview
+## Page Definition
 Rx-Bot implements an intuitive file system-based routing system inspired by Next.js. This approach allows you to define your bot's pages by simply creating files in your project structure, making routing straightforward and maintainable.
 
-## Basic Usage
-
-### Page Definition
 Create your page component in `src/app/page.tsx`:
 
 ```tsx
